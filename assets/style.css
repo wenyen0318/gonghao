@@ -277,3 +277,6 @@ details.src[open] summary { margin-bottom: 6px; }
 .use-steps { margin: 12px 0 16px; padding-left: 1.4em; }
 .use-steps li { margin: 8px 0; line-height: 1.75; }
 .use-steps li::marker { color: var(--text, #2F4A48); font-weight: 700; }
+
+/* 長網址自動換行，避免手機版被撐寬 */
+main a { overflow-wrap: anywhere; }
