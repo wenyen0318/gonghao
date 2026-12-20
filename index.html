@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>共好｜保育共生地申請輔助網站</title>
+<meta name="description" content="共好：幫土地所有人、農民和社區，一步一步查懂保育共生地（陸域 OECM）的資料，並準備經營計畫書第二章。學生課程作業，非官方網站。">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%23E6EBE0' stroke='%239BC1BC'/%3E%3Cpath d='M16 26C9 22 8 13 16 6c8 7 7 16 0 20z' fill='%2336C9C6'/%3E%3Cpath d='M16 26V11' stroke='%232F4A48' stroke-width='1.6'/%3E%3C/svg%3E">
+<script src="config.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要內容</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="共好首頁">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#E6EBE0" stroke="#9BC1BC"/><path d="M16 26C9 22 8 13 16 6c8 7 7 16 0 20z" fill="#36C9C6"/><path d="M16 26V11M16 18l-4-3M16 15l4-3" stroke="#2F4A48" stroke-width="1.6" stroke-linecap="round" fill="none"/></svg>
+      共好 <small>保育共生地申請輔助</small>
+    </a>
+    <nav class="nav" aria-label="主要選單">
+      <a href="index.html" aria-current="page">首頁</a>
+      <a href="wiki.html">Wiki 知識庫</a>
+      <a href="cases.html">成功案例</a>
+      <a href="index.html#assistant">計畫書小助手</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <!-- 1. 主視覺 -->
+  <section class="hero">
+    <div class="wrap hero-art">
+      <div>
+        <h1>共好</h1>
+        <p class="tagline">查懂「保育共生地」，一步一步寫好計畫書。</p>
+        <p class="define">
+          「保育共生地」是臺灣對<strong>通過認證的陸域 OECM</strong> 的中文名稱。
+          OECM 的意思是「其他有效的區域型保育措施」：不是保護區，卻因為長期良好的經營管理，實際把生物多樣性（各種生物和牠們的生活環境）照顧得很好的地方。
+          <a href="wiki.html#what-is-oecm">看完整說明</a>
+        </p>
+        <div class="actions">
+          <a class="btn" id="hero-start" href="#assistant">開始準備計畫書 <span aria-hidden="true">→</span></a>
+          <a class="btn secondary" href="wiki.html#what-is-oecm">先認識保育共生地</a>
+        </div>
+      </div>
+      <div class="art" aria-hidden="true">
+        <!-- 簡單的幾何插圖：田、林、水。不是照片，也不是任何官方標章 -->
+        <svg viewBox="0 0 360 280">
+          <rect x="10" y="20" width="340" height="250" rx="28" fill="#E6EBE0" stroke="#9BC1BC"/>
+          <circle cx="282" cy="78" r="28" fill="#F4F1BB" stroke="#ED6A5A" stroke-width="3"/>
+          <path d="M10 190 C80 150 140 170 200 150 S320 130 350 150 V242 a28 28 0 0 1 -28 28 H38 a28 28 0 0 1 -28 -28z" fill="#9BC1BC" opacity=".55"/>
+          <path d="M10 222 C90 200 170 232 250 210 S330 200 350 206 V242 a28 28 0 0 1 -28 28 H38 a28 28 0 0 1 -28 -28z" fill="#36C9C6" opacity=".55"/>
+          <g fill="#2F4A48" opacity=".85">
+            <path d="M70 168 l16 -46 l16 46z"/><rect x="84" y="166" width="4" height="12"/>
+            <path d="M104 160 l20 -58 l20 58z"/><rect x="122" y="158" width="4" height="14"/>
+            <path d="M146 164 l14 -40 l14 40z"/><rect x="158" y="162" width="4" height="11"/>
+          </g>
+          <g stroke="#2F4A48" stroke-width="2" stroke-linecap="round" opacity=".7">
+            <path d="M226 176 v-14 M236 178 v-16 M246 176 v-14 M256 178 v-16 M266 176 v-14 M276 178 v-16 M286 176 v-14"/>
+          </g>
+          <path d="M60 248 q10 -8 20 0 q10 8 20 0" stroke="#2F4A48" stroke-width="2" fill="none" opacity=".6"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. 介紹影片 -->
+  <section class="section" id="video" aria-labelledby="video-h">
+    <div class="wrap">
+      <span class="eyebrow">3 分鐘看懂</span>
+      <h2 id="video-h">介紹影片</h2>
+      <p class="lead">用 3 分鐘認識保育共生地，以及這個網站可以怎麼幫你。</p>
+      <div class="video-box" id="video-box">
+        <div class="video-ph">
+          <span class="big">影片準備中</span>
+          <span>影片完成後會放在這裡。</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. 小助手五步驟 -->
+  <section class="section" id="assistant" aria-labelledby="assistant-h">
+    <div class="wrap">
+      <span class="eyebrow">計畫書小助手</span>
+      <h2 id="assistant-h">五個步驟，準備計畫書第二章</h2>
+      <p class="lead">
+        小助手<strong>只協助經營計畫書的第二章「場域環境說明」</strong>（2-1～2-5 節）。
+        申請書、證明文件和計畫書的其他章節，要由你自己準備。
+        小助手給的<strong>建議</strong>來自本站 <a href="wiki.html">Wiki</a>，<strong>草稿</strong>來自你填寫的資料；送件前請自己再確認，實際規定以林業及自然保育署（簡稱林保署）公告為準。
+      </p>
+      <ol class="grid cols-5 steps" style="list-style:none;padding:0;margin:0">
+        <li class="card step"><h3>資格初判</h3><p>先看你的土地大致符不符合申請條件。<br><a href="wiki.html#certification-criteria">四項認證條件</a></p></li>
+        <li class="card step"><h3>資料盤點</h3><p>列出手上已有的資料，例如範圍圖、照片、調查或觀察紀錄。</p></li>
+        <li class="card step"><h3>補足缺口</h3><p>對照第二章要寫的內容，找出還缺什麼，並給撰寫建議。</p></li>
+        <li class="card step highlight"><h3>撰寫第二章</h3><p>依你提供的資料，起草 2-1～2-5 節。</p></li>
+        <li class="card step"><h3>檢核與匯出 Word</h3><p>檢查草稿，再匯出成 Word 檔，讓你自己修改。</p></li>
+      </ol>
+      <div class="card" style="margin-top:18px">
+        <strong>第二章有哪幾節？</strong>每一節都有撰寫指引：
+        <ul class="chapter-list">
+          <li><a href="wiki.html#howto-2-1-site">2-1 場域地點概要</a></li>
+          <li><a href="wiki.html#howto-2-2-land-use">2-2 土地利用及其變遷</a></li>
+          <li><a href="wiki.html#howto-2-3-values">2-3 生物多樣性價值</a></li>
+          <li><a href="wiki.html#howto-2-4-services">2-4 生態系服務價值</a></li>
+          <li><a href="wiki.html#howto-2-5-threats">2-5 威脅與壓力</a></li>
+        </ul>
+      </div>
+      <p style="margin-top:22px">
+        <a class="btn" data-colab href="#assistant">開啟計畫書小助手（Colab）</a>
+        <span class="muted" data-colab-note></span>
+      </p>
+
+      <!-- 小助手使用步驟（Colab 通用操作；完成小助手後請依實際畫面修改） -->
+      <div class="card how-to-use" id="how-to-use" style="margin-top:18px">
+        <h3 style="margin-top:0">怎麼使用小助手？</h3>
+        <p class="muted" style="margin-top:0">小助手放在 Google Colab：一個在瀏覽器裡就能用的線上程式筆記本，不用在電腦上安裝任何軟體。</p>
+        <ol class="use-steps">
+          <li><strong>準備 Google 帳號和 API 金鑰</strong>：Colab 要登入 Google 帳號才能使用；小助手要用 Groq 的 API 金鑰（一串讓程式使用 AI 服務的密碼）才能給建議和起草。申請方式：到 <a href="https://console.groq.com/keys" target="_blank" rel="noopener">Groq 金鑰頁面 ↗</a> 註冊登入，按「Create API Key」建立金鑰，建立後馬上複製，存在安全的地方。金鑰就像密碼，不要給別人。</li>
+          <li><strong>開啟小助手</strong>：按上方的「開啟計畫書小助手」，會在新分頁打開。</li>
+          <li><strong>把金鑰貼進 Colab 的「密鑰」</strong>：點 Colab 左側的鑰匙圖示 🔑「密鑰」→「新增密鑰」，「名稱」填 <code>Groq</code>（大小寫要一樣），「值」貼上你的 Groq 金鑰，再打開「筆記本存取權」。只要做一次，下次打開會自動帶入。沒設定也沒關係：執行時程式會跳出輸入框，把金鑰貼進去按 Enter 即可（輸入時畫面不會顯示）。</li>
+          <li><strong>全部執行</strong>：點上方選單「執行階段」→「全部執行」。如果跳出提醒視窗，確認是本站提供的小助手再按「仍要執行」；如果詢問能不能存取密鑰，請按允許。稍等一下，筆記本最下方「啟動介面」那一格的下面，會出現「共好：保育共生地計畫書小助手」的畫面。</li>
+          <li><strong>依序完成 5 個分頁</strong>：1 資格初判 → 2 資料盤點 → 3 補足缺口 → 4 撰寫第二章 → 5 檢核與匯出。請不要輸入身分證字號等個人資料。</li>
+          <li><strong>匯出 Word</strong>：在「5 檢核與匯出」先按「自我檢核」，再按「匯出 Word」，從「第二章草稿、送件前待辦」下載檔案，回到電腦上自己修改、補上照片和圖。</li>
+        </ol>
+        <p class="note warn">
+          <strong>關閉前記得下載進度檔！</strong>
+          Colab 關掉後，填過的內容就會清空。離開前請展開畫面上方的「儲存與載入進度」，下載進度檔存在電腦裡（進度檔只存表單內容，不存證件影本）；下次打開小助手，在同一個地方載入進度檔，就能接著做。
+        </p>
+        <p class="note" style="margin-bottom:0">
+          小助手產生的建議和草稿只是起點，<strong>送件前一定要自己檢查</strong>，內容要符合你場域的真實狀況。
+          不懂某個名詞時，可以查 <a href="wiki.html#glossary">名詞小辭典</a>。
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. 三個入口 -->
+  <section class="section" id="entries" aria-labelledby="entries-h">
+    <div class="wrap">
+      <span class="eyebrow">從這裡開始</span>
+      <h2 id="entries-h">三個入口</h2>
+      <div class="grid cols-3" style="margin-top:18px">
+        <div class="card entry">
+          <h3>計畫書小助手</h3>
+          <p>在 Google Colab（瀏覽器裡就能用的線上程式筆記本）一步一步回答問題，起草第二章。</p>
+          <a class="btn" data-colab href="#assistant">開啟小助手</a>
+        </div>
+        <div class="card entry">
+          <h3>Wiki 知識庫</h3>
+          <p>用白話整理保育共生地的定義、認證條件、申請流程，以及第二章 5 節的撰寫指引。每句話都標出資料來源。</p>
+          <a class="btn" href="wiki.html">進入 Wiki</a>
+        </div>
+        <div class="card entry">
+          <h3>成功案例</h3>
+          <p>依縣市瀏覽林保署公開的認證場域：面積、生物多樣性價值與官方來源連結。</p>
+          <a class="btn" href="cases.html">看成功案例</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>學生課程作業，非官方網站，不代表林業及自然保育署的審查結果。</strong></p>
+    <p>內容整理自農業部林業及自然保育署、CBD、IUCN 等公開資料；實際規定以主管機關公告為準。</p>
+    <p>國立臺灣大學「生成式 AI：文字與圖像生成的原理與實務」期末專案。</p>
+  </div>
+</footer>
+
+<script src="assets/common.js"></script>
+<script>
+  // 影片：設定檔有 YouTube 網址就嵌入，沒有就保留「影片準備中」
+  (function () {
+    var id = Gonghao.youtubeId(Gonghao.config.VIDEO_URL);
+    if (!id) return;
+    var box = document.getElementById('video-box');
+    box.innerHTML = '';
+    var f = document.createElement('iframe');
+    f.src = 'https://www.youtube-nocookie.com/embed/' + id;
+    f.title = '共好：保育共生地 3 分鐘介紹影片';
+    f.loading = 'lazy';
+    f.allow = 'accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
+    f.allowFullscreen = true;
+    f.referrerPolicy = 'strict-origin-when-cross-origin';
+    box.appendChild(f);
+  })();
+</script>
+</body>
+</html>

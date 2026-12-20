@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wiki 知識庫｜共好</title>
+<meta name="description" content="共好 Wiki：用白話整理保育共生地（陸域 OECM）的定義、認證條件、申請流程與經營計畫書第二章撰寫指引，每句事實都標出來源。">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%23E6EBE0' stroke='%239BC1BC'/%3E%3Cpath d='M16 26C9 22 8 13 16 6c8 7 7 16 0 20z' fill='%2336C9C6'/%3E%3Cpath d='M16 26V11' stroke='%232F4A48' stroke-width='1.6'/%3E%3C/svg%3E">
+<script src="config.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">跳到主要內容</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="共好首頁">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#E6EBE0" stroke="#9BC1BC"/><path d="M16 26C9 22 8 13 16 6c8 7 7 16 0 20z" fill="#36C9C6"/><path d="M16 26V11M16 18l-4-3M16 15l4-3" stroke="#2F4A48" stroke-width="1.6" stroke-linecap="round" fill="none"/></svg>
+      共好 <small>保育共生地申請輔助</small>
+    </a>
+    <nav class="nav" aria-label="主要選單">
+      <a href="index.html">首頁</a>
+      <a href="wiki.html" aria-current="page">Wiki 知識庫</a>
+      <a href="cases.html">成功案例</a>
+      <a href="index.html#assistant">計畫書小助手</a>
+    </nav>
+  </div>
+</header>
+
+<div class="wrap wiki-layout">
+  <aside class="sidebar" id="sidebar" aria-label="Wiki 目錄與搜尋">
+    <button class="btn secondary sidebar-toggle" id="sidebar-toggle" aria-expanded="false" aria-controls="sidebar-panel">
+      <span>目錄與搜尋</span><span aria-hidden="true" id="toggle-icon">▾</span>
+    </button>
+    <div class="sidebar-panel" id="sidebar-panel">
+      <form class="search-box" role="search" id="search-form">
+        <label for="search">搜尋 Wiki</label>
+        <input id="search" type="search" placeholder="例如：知情同意、範圍圖" autocomplete="off">
+      </form>
+      <nav class="toc" id="toc" aria-label="Wiki 目錄"><p class="muted">目錄載入中…</p></nav>
+    </div>
+  </aside>
+
+  <main class="content" id="content" tabindex="-1">
+    <div class="loading" id="view"><p>Wiki 載入中…</p></div>
+  </main>
+</div>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>學生課程作業，非官方網站，不代表林業及自然保育署的審查結果。</strong></p>
+    <p>內容整理自農業部林業及自然保育署、CBD、IUCN 等公開資料；實際規定以主管機關公告為準。</p>
+    <p class="muted" id="data-version"></p>
+  </div>
+</footer>
+
+<script src="data/wiki-bundle.js"></script>
+<script src="assets/common.js"></script>
+<script src="assets/wiki.js"></script>
+</body>
+</html>

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>成功案例｜共好</title>
+<meta name="description" content="依縣市瀏覽林業及自然保育署公開的保育共生地認證場域：件數、面積、生物多樣性價值與官方來源連結。">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%23E6EBE0' stroke='%239BC1BC'/%3E%3Cpath d='M16 26C9 22 8 13 16 6c8 7 7 16 0 20z' fill='%2336C9C6'/%3E%3Cpath d='M16 26V11' stroke='%232F4A48' stroke-width='1.6'/%3E%3C/svg%3E">
+<script src="config.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要內容</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="共好首頁">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#E6EBE0" stroke="#9BC1BC"/><path d="M16 26C9 22 8 13 16 6c8 7 7 16 0 20z" fill="#36C9C6"/><path d="M16 26V11M16 18l-4-3M16 15l4-3" stroke="#2F4A48" stroke-width="1.6" stroke-linecap="round" fill="none"/></svg>
+      共好 <small>保育共生地申請輔助</small>
+    </a>
+    <nav class="nav" aria-label="主要選單">
+      <a href="index.html">首頁</a>
+      <a href="wiki.html">Wiki 知識庫</a>
+      <a href="cases.html" aria-current="page">成功案例</a>
+      <a href="index.html#assistant">計畫書小助手</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="section" style="padding-bottom:28px">
+    <div class="wrap">
+      <span class="eyebrow">成功案例</span>
+      <h2 style="font-size:34px">已通過認證的場域</h2>
+      <p class="lead">
+        這一頁整理<strong>農業部林業及自然保育署（林保署）</strong>網站公開的「認證場域」資料。
+        每一筆都附官方來源連結；官方沒有寫的欄位，這裡寫「官方未公開」，不自行推測。
+      </p>
+      <div id="stats"></div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:28px" aria-labelledby="map-h">
+    <div class="wrap map-layout">
+      <div>
+        <h2 id="map-h" style="font-size:22px">依縣市看</h2>
+        <p class="muted" style="margin-top:0">點縣市方塊，下方只顯示那個縣市的場域；再點一次取消。</p>
+        <div class="tilemap" id="tilemap" role="group" aria-label="臺灣縣市方塊圖"></div>
+        <div class="map-legend" aria-hidden="true">
+          <span><span class="sw" style="background:#FBFAE6;border-style:dashed"></span>0</span>
+          <span><span class="sw" style="background:#D7F1F0"></span>1–2</span>
+          <span><span class="sw" style="background:#ABE6E4"></span>3–4</span>
+          <span><span class="sw" style="background:#7FDAD8"></span>5–8</span>
+          <span><span class="sw" style="background:#36C9C6"></span>9 處以上</span>
+        </div>
+        <p class="note" style="margin-top:12px">示意圖：一個方塊代表一個縣市，位置大致照地理排列，不代表實際形狀或大小，也<strong>不標示場域的實際位置</strong>。數字是官方列表在該縣市的場域數。</p>
+      </div>
+      <div id="why"></div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:28px" aria-labelledby="list-h">
+    <div class="wrap">
+      <h2 id="list-h" style="font-size:22px">場域列表</h2>
+      <form class="filters" id="filters" onsubmit="return false">
+        <label>縣市<select id="f-county"><option value="">全部縣市</option></select></label>
+        <label>認證分級<select id="f-level"><option value="">全部</option><option>保育共生地</option><option>候選保育共生地</option></select></label>
+        <label>生物多樣性價值<select id="f-value"><option value="">全部</option></select></label>
+        <label>名稱或鄉鎮<input id="f-q" type="search" placeholder="例如：濕地、卓溪"></label>
+        <button type="button" class="btn secondary" id="f-reset">清除條件</button>
+      </form>
+      <p class="note">
+        「棲地類型」：林保署各場域頁沒有這個欄位，所以每一筆都寫「官方未公開」。
+        「生物多樣性價值」照官方場域頁抄錄；官方頁用的是 7 類的寫法，和 115 年 7 月版申請書的 6 類不同，見 Wiki〈<a href="wiki.html#biodiversity-values">什麼算「重要生物多樣性價值」？</a>〉。
+      </p>
+      <p class="count-line" id="count" aria-live="polite"></p>
+      <div class="case-grid" id="cases"></div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>學生課程作業，非官方網站，不代表林業及自然保育署的審查結果。</strong></p>
+    <p>案例資料來源：農業部林業及自然保育署「保育共生地－認證場域」公開網頁，以官方最新公告為準。</p>
+  </div>
+</footer>
+
+<script src="data/cases-data.js"></script>
+<script src="assets/common.js"></script>
+<script src="assets/cases.js"></script>
+</body>
+</html>
