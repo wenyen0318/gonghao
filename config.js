@@ -6,7 +6,7 @@ window.GONGHAO_CONFIG = {
   /* 首頁 3 分鐘介紹影片的 YouTube 網址。
    * 可貼 https://www.youtube.com/watch?v=xxxx 或 https://youtu.be/xxxx。
    * 留空 "" 時，首頁顯示「影片準備中」。 */
-  VIDEO_URL: "https://youtu.be/OWIOpRJszrY",
+  VIDEO_URL: "https://youtu.be/3QN3p1IhzWA",
 
   /* 計畫書小助手（Google Colab）的網址。留空 "" 時，按鈕顯示「準備中」且不能點。 */
   COLAB_URL: "https://colab.research.google.com/drive/1Z4wE--F3x8u3ImyF7WHfNPFWxNF0iWlr?usp=sharing",
